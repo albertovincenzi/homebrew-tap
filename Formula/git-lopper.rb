@@ -5,21 +5,21 @@
 class GitLopper < Formula
   desc "Find stale git worktrees in all your repositories and remove them safely"
   homepage "https://github.com/albertovincenzi/git-lopper"
-  version "2.2.0"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.2.0/git-lopper_2.2.0_darwin_amd64.tar.gz"
-      sha256 "11821afdb0547dcc6c0ae260a34d43457898194aef462627eb0dae1ffd70bdbf"
+      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.3.0/git-lopper_2.3.0_darwin_amd64.tar.gz"
+      sha256 "94162f3b901317cdb071028ab4ea86cc1c49f8a1032b0c6cb028a0e7586b28aa"
 
       define_method(:install) do
         bin.install "git-lopper"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.2.0/git-lopper_2.2.0_darwin_arm64.tar.gz"
-      sha256 "6c5a96768484b0f3aaf74d8364450682c9962a252a8090bae60d96512135b751"
+      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.3.0/git-lopper_2.3.0_darwin_arm64.tar.gz"
+      sha256 "84f1ff6f5258bcded42ff24c72f55723eb95f13bb147e23b3d1a37a6f30cb098"
 
       define_method(:install) do
         bin.install "git-lopper"
@@ -29,15 +29,15 @@ class GitLopper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.2.0/git-lopper_2.2.0_linux_amd64.tar.gz"
-      sha256 "1698ce48c6417c1fdb509a8fab94f3ff379a95f735e7d498746dadeb64636b6d"
+      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.3.0/git-lopper_2.3.0_linux_amd64.tar.gz"
+      sha256 "10fc3a6cbdcb4e1fcc08b92050e82a31fa75f3462ca4805d74a6105b7af93410"
       define_method(:install) do
         bin.install "git-lopper"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.2.0/git-lopper_2.2.0_linux_arm64.tar.gz"
-      sha256 "e8c3e451e5160f6be58656147f3764643b9db69b09a8a6f546d4c0438b0b900f"
+      url "https://github.com/albertovincenzi/git-lopper/releases/download/v2.3.0/git-lopper_2.3.0_linux_arm64.tar.gz"
+      sha256 "26e13caa0c8e0d2ad609f0ebda5fb469db299d6102ad766b2fd1b0ce362b3e7d"
       define_method(:install) do
         bin.install "git-lopper"
       end
