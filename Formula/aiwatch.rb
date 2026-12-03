@@ -5,21 +5,21 @@
 class Aiwatch < Formula
   desc "A TUI to watch the CPU and memory of Claude, Codex and ChatGPT processes, and kill them"
   homepage "https://github.com/albertovincenzi/aiwatch"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.2/aiwatch_0.3.2_darwin_amd64.tar.gz"
-      sha256 "ee3c5f16534b9990347f17ccb93b2f631d2b078c63fc910b1e3298e0a56d42df"
+      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.3/aiwatch_0.3.3_darwin_amd64.tar.gz"
+      sha256 "0d5dcb1e70587014eb38482783e0baa51561f0e2e99cd64f2f24ac601b926d0d"
 
       define_method(:install) do
         bin.install "aiwatch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.2/aiwatch_0.3.2_darwin_arm64.tar.gz"
-      sha256 "2f1437a5885ad925c7c46763052d208931336f01fa382733adcc91d94e3ef4fa"
+      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.3/aiwatch_0.3.3_darwin_arm64.tar.gz"
+      sha256 "c139df6e78519002c114f09022c7330e227b11ba60d7a5dfaa610526b7fe799e"
 
       define_method(:install) do
         bin.install "aiwatch"
@@ -29,15 +29,15 @@ class Aiwatch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.2/aiwatch_0.3.2_linux_amd64.tar.gz"
-      sha256 "cfbcc4a691c0fd74d8e1d794283cef98c724f522c08f041d8f911c99e6cb3c5f"
+      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.3/aiwatch_0.3.3_linux_amd64.tar.gz"
+      sha256 "0d80c040ab9f832e5245a98b74d7bf38967398d9b0d759f84ed5ea8287c5600d"
       define_method(:install) do
         bin.install "aiwatch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.2/aiwatch_0.3.2_linux_arm64.tar.gz"
-      sha256 "e1008b96b828d3a059084313ae85f2797bee89545f92b9ed8e2803e17541aebf"
+      url "https://github.com/albertovincenzi/aiwatch/releases/download/v0.3.3/aiwatch_0.3.3_linux_arm64.tar.gz"
+      sha256 "76f48ba47eebbf40cf92dbbe4087412f9149aaa2770c48e2f939b38fdf2b723f"
       define_method(:install) do
         bin.install "aiwatch"
       end
