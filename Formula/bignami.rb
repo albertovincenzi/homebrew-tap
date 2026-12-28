@@ -5,21 +5,21 @@
 class Bignami < Formula
   desc "A TUI cheat sheet for forgetful devs: AWS and Kubernetes commands with live output"
   homepage "https://github.com/albertovincenzi/bignami"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.2/bignami_0.2.2_darwin_amd64.tar.gz"
-      sha256 "46463b5c5dfaa55524eb05f51f681ad4ad94bf54689ff2e07a3e95189e444ce0"
+      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.3/bignami_0.2.3_darwin_amd64.tar.gz"
+      sha256 "912deae6d8b18f64ea2ff680f04d0fdd7cdfb2b90e2538efc6b2c8eea5595732"
 
       define_method(:install) do
         bin.install "bignami"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.2/bignami_0.2.2_darwin_arm64.tar.gz"
-      sha256 "c2f933201e531e8577229fc336b4c257353381c71441558b8f06f3365f2ffcc8"
+      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.3/bignami_0.2.3_darwin_arm64.tar.gz"
+      sha256 "081eeb4caaa288aaba5d28569dfd4bffe8e24d3aecf1436d76b0a62802ecc8bb"
 
       define_method(:install) do
         bin.install "bignami"
@@ -29,15 +29,15 @@ class Bignami < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.2/bignami_0.2.2_linux_amd64.tar.gz"
-      sha256 "31ec9e00c20bda549c29bf8bfe013c8db31e4b38f9da0aa8ec136fd8fae3b47e"
+      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.3/bignami_0.2.3_linux_amd64.tar.gz"
+      sha256 "8e261f22c2187e9bfe00be92f446c8266148d9424e8838c069a21c2c872d157f"
       define_method(:install) do
         bin.install "bignami"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.2/bignami_0.2.2_linux_arm64.tar.gz"
-      sha256 "7f3d5e40dff256f8e70abd6dba35f5955dfcc012398888a3cf82b5454fbfc703"
+      url "https://github.com/albertovincenzi/bignami/releases/download/v0.2.3/bignami_0.2.3_linux_arm64.tar.gz"
+      sha256 "6c0277469e834771cf0d4c051b27673383f660832a78b4317aae27705973ee34"
       define_method(:install) do
         bin.install "bignami"
       end
